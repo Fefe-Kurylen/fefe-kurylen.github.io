@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Shasha</title><p>Transfert…</p>
+<script>
+(async()=>{const f=new URLSearchParams(location.search).get('f')||'premium-iphone.png';
+const b=await (await fetch(f,{cache:'no-store'})).arrayBuffer();
+(window.opener||window.parent).postMessage({shasha:f,buf:b},'*',[b]);document.body.textContent='OK';setTimeout(()=>window.close(),800);})();
+</script>
